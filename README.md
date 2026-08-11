@@ -1,119 +1,164 @@
-# Hi, I'm Shivakant Mishra 👋
+<div align="center">
 
-### Full-Stack Developer | AI & Backend Engineering | Automation
+# 👋 Hi, I'm Shivakant Mishra
 
-I build and ship production-grade web applications, AI-powered products,
-backend systems, and real-time automation.
+### Full-Stack Developer • AI Engineer • Builder
 
-Currently focused on building practical AI systems with JavaScript,
-TypeScript, Python, Node.js, FastAPI, PostgreSQL, and modern AI APIs.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+AI-powered+products+%F0%9F%A4%96;Engineering+real-time+voice+systems+%F0%9F%8E%99%EF%B8%8F;Creating+scalable+full-stack+applications+%F0%9F%9A%80;Turning+ideas+into+production+software+%F0%9F%92%BB" />
 
-🏆 National Winner — GeeksforGeeks Hackathon 2026  
-💼 Software Engineer Intern — QuantumRealm AI Labs  
-🌾 Founder & Developer — KisanSmart  
-🎓 BCA — 8.29 CGPA | College Topper
+<br/>
+
+<a href="https://github.com/Shivakantmishra05">
+<img src="https://komarev.com/ghpvc/?username=Shivakantmishra05&label=Profile%20Views&color=0e75b6&style=flat" />
+</a>
+
+<a href="https://github.com/Shivakantmishra05?tab=followers">
+<img src="https://img.shields.io/github/followers/Shivakantmishra05?label=Followers&style=flat" />
+</a>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 👨‍💻 About Me
+
+I'm a **Full-Stack Developer focused on AI, backend engineering, and automation**.
+
+I enjoy taking an idea from **problem → architecture → development → deployment** and turning it into something people can actually use.
+
+- 🏆 **National Winner — GeeksforGeeks Hackathon 2026**
+- 💼 **Software Engineer Intern — QuantumRealm AI Labs**
+- 🌾 Founder & Full-Stack Developer of **KisanSmart**
+- 🎙️ Building **AI-powered real-time voice systems**
+- 🧠 Interested in **AI Engineering, Backend Systems & Automation**
+- 🎓 BCA — **8.29 CGPA | College Topper**
+
+> **I don't just write code — I build, ship, and iterate.**
+
+---
+
+## 🚀 What I'm Building
 
 ### 🌾 KisanSmart
-AI-powered farming intelligence platform helping farmers make better
-decisions around crop selection, weather, profitability, disease diagnosis,
-and mandi prices.
 
-**Stack:** React · TypeScript · Node.js · Express · PostgreSQL · Supabase · Gemini
+An AI-powered farming intelligence platform designed to help farmers make
+better decisions around **crop selection, weather, profitability,
+disease diagnosis, and mandi prices**.
+
+**React · TypeScript · Node.js · Express · PostgreSQL · Supabase · Gemini**
 
 ---
 
-### 📞 DreamHome Voice CRM
-AI voice sales and CRM platform capable of handling outbound calls,
-real-time conversations, lead qualification, and automated CRM records.
+### 🎙️ DreamHome Voice CRM
 
-**Stack:** React · TypeScript · FastAPI · PostgreSQL · Twilio · Deepgram · Cartesia
+An AI voice sales and CRM platform combining **real-time voice conversations,
+lead qualification, automated CRM records, and analytics**.
+
+**React · TypeScript · FastAPI · PostgreSQL · Twilio · Deepgram · Cartesia**
 
 ---
 
 ### 🧠 TrueCast
-AI-powered fact and claim verification system built during the
-GeeksforGeeks National Hackathon 2026.
 
-**Achievement:** 🏆 National Winner — 1,500+ teams
+An AI-powered fact and claim verification system built during the
+**GeeksforGeeks National Hackathon 2026**.
 
-**Stack:** React · Vite · Node.js · Express · Gemini API
+🏆 **National Winner — 1,500+ teams**
+
+**React · Vite · Node.js · Express · Gemini API**
 
 ---
 
 ### 📊 DashTalk
-Conversational Business Intelligence platform allowing users to query
-datasets using natural language instead of SQL.
 
-**Stack:** React · Vite · Node.js · PostgreSQL · Gemini · Socket.io · Recharts
+A conversational BI platform that lets users explore datasets using
+**natural language instead of SQL**.
+
+**React · Vite · Node.js · PostgreSQL · Gemini · Socket.io · Recharts**
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+### 💻 Languages
 
-JavaScript · TypeScript · Python · Java · C++ · SQL
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,html,css" />
+</p>
 
-**Frontend**
+### ⚛️ Frontend
 
-React · Vite · Tailwind CSS · shadcn/ui · TanStack Query · Zustand
+<p>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+</p>
 
-**Backend**
+### ⚙️ Backend
 
-Node.js · Express.js · FastAPI · REST APIs · JWT · RBAC
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
+</p>
 
-**Database**
+### 🗄️ Databases & Infrastructure
 
-PostgreSQL · MongoDB · Redis · Supabase · SQLAlchemy
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,docker" />
+</p>
 
-**AI & Real-Time**
+### 🤖 AI & Real-Time
 
-OpenAI API · Gemini API · Twilio · Deepgram · Cartesia · Socket.io
+`OpenAI API` · `Gemini API` · `Twilio` · `Deepgram` · `Cartesia` · `Socket.io`
 
-**DevOps**
+### ☁️ Deployment & Tools
 
-Git · GitHub · Docker · Railway · Vercel · Netlify · Cloudflare Workers
-
----
-
-## 💼 Experience
-
-**Software Engineer Intern — QuantumRealm AI Labs**
-
-Worked on production applications, REST APIs, database changes,
-testing, debugging, Git workflows, and deployment processes.
-
-**Freelance Full-Stack Developer**
-
-Built and deployed production websites and applications for real clients,
-handling development, deployment, and post-launch improvements.
+`Git` · `GitHub` · `Railway` · `Vercel` · `Netlify` · `Cloudflare Workers`
 
 ---
 
 ## 🏆 Achievements
 
-- 🥇 National Winner — GeeksforGeeks Hackathon 2026
-- 🥇 College Topper — BCA, IMS Noida
-- 📈 8.29 CGPA
-- 💻 Built and deployed production applications
-- 🚀 Experience across AI, backend, full-stack and real-time systems
+<div align="center">
+
+| 🏆 Achievement | Details |
+|---|---|
+| 🥇 **National Hackathon Winner** | GeeksforGeeks Hackathon 2026 |
+| 🥇 **College Topper** | BCA — IMS Noida |
+| 📈 **8.29 CGPA** | BCA Program |
+| 💼 **Software Engineer Intern** | QuantumRealm AI Labs |
+| 🚀 **Production Projects** | Full-Stack & AI Applications |
+
+</div>
 
 ---
 
-## 📫 Connect With Me
+## 💼 Experience
 
-🌐 [Portfolio](https://shivakantmishra.netlify.app/)
+### Software Engineer Intern — QuantumRealm AI Labs
 
-💼 [LinkedIn](https://linkedin.com/in/shivakant-mishra)
+Worked on production web applications involving:
 
-💻 [GitHub](https://github.com/Shivakantmishra05)
+- REST API development
+- Database changes
+- Debugging & testing
+- Git-based development workflows
+- Deployment and production engineering
 
-📧 shivakantmishra1915@gmail.com
+### Freelance Full-Stack Developer
+
+Built and deployed production websites and applications for real clients,
+handling the complete development lifecycle from requirements to deployment
+and post-launch improvements.
 
 ---
 
-### 🚀 Build. Ship. Learn. Repeat.
+## 🧠 Currently Exploring
+
+```text
+AI Engineering
+      ↓
+LLM-powered Applications
+      ↓
+Real-Time Voice AI
+      ↓
+Backend Architecture
+      ↓
+Automation & Intelligent Systems
