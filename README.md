@@ -8,13 +8,7 @@
 
 <br/>
 
-<a href="https://github.com/Shivakantmishra05">
-<img src="https://komarev.com/ghpvc/?username=Shivakantmishra05&label=Profile%20Views&color=0e75b6&style=flat" />
-</a>
 
-<a href="https://github.com/Shivakantmishra05?tab=followers">
-<img src="https://img.shields.io/github/followers/Shivakantmishra05?label=Followers&style=flat" />
-</a>
 
 </div>
 
